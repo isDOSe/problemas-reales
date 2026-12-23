@@ -1,0 +1,72 @@
+name: Deploy a producción
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-problemas-reales
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    name: Publicar en isdose
+    runs-on: ubuntu-latest
+    env:
+      SSH_HOST: ${{ secrets.SSH_HOST }}
+      SSH_USER: ${{ secrets.SSH_USER }}
+      SSH_PORT: ${{ secrets.SSH_PORT || '22' }}
+      SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
+      DEPLOY_PATH: ${{ secrets.DEPLOY_PATH }}
+      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      CF_ZONE_ID: ${{ secrets.CF_ZONE_ID }}
+
+    steps:
+      - name: Descargar el código
+        uses: actions/checkout@v4
+
+      - name: Revisar archivos y sintaxis
+        run: |
+          set -euo pipefail
+          test -f public/index.html
+          test -f public/producto/index.html
+          test -f public/checkout/index.html
+          test -f public/felicidades/index.html
+          test -f public/assets/js/productos.js
+          test -f public/assets/img/compartir-whatsapp.jpg
+          for archivo in public/assets/js/*.js; do
+            node --check "$archivo"
+          done
+          echo "Sitio validado."
+
+      - name: Preparar SSH
+        run: |
+          set -euo pipefail
+          mkdir -p ~/.ssh
+          printf '%s\n' "$SSH_PRIVATE_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          ssh-keyscan -p "$SSH_PORT" -H "$SSH_HOST" >> ~/.ssh/known_hosts
+
+      - name: Subir el sitio por rsync
+        run: |
+          set -euo pipefail
+          rsync -az --delete \
+            --exclude '.well-known/' \
+            --exclude 'cgi-bin/' \
+            -e "ssh -i ~/.ssh/deploy_key -p $SSH_PORT -o BatchMode=yes -o ConnectTimeout=20" \
+            public/ "$SSH_USER@$SSH_HOST:$DEPLOY_PATH/"
+
+      - name: Purgar la caché de Cloudflare
+        if: ${{ env.CF_API_TOKEN != '' && env.CF_ZONE_ID != '' }}
+        run: |
+          set -euo pipefail
+          curl -sS -f -X POST \
+            "https://api.cloudflare.com/client/v4/zones/$CF_ZONE_ID/purge_cache" \
+            -H "Authorization: Bearer $CF_API_TOKEN" \
+            -H "Content-Type: application/json" \
+            --data '{"purge_everything":true}' > /dev/null
+          echo "Caché de Cloudflare purgada."

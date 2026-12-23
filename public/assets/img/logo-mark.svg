@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" width="72" height="72" role="img" aria-label="Problemas Reales">
+  <title>Problemas Reales</title>
+  <rect x="6" y="8" width="60" height="60" rx="17" fill="#14130F"/>
+  <rect x="2" y="2" width="60" height="60" rx="17" fill="#F04A24" stroke="#14130F" stroke-width="3.5"/>
+  <path d="M16 17h31a8 8 0 0 1 8 8v7a8 8 0 0 1-8 8H31l-8.5 8.5.8-8.5H16a8 8 0 0 1-8-8v-7a8 8 0 0 1 8-8Z" fill="#F6F0E2" stroke="#14130F" stroke-width="3.2" stroke-linejoin="round"/>
+  <circle cx="25" cy="25.5" r="3.2" fill="#14130F"/>
+  <circle cx="37" cy="25.5" r="3.2" fill="#14130F"/>
+  <circle cx="49" cy="25.5" r="3.2" fill="#14130F"/>
+  <path d="M53 39.5c3.6 1.7 5.6 4.3 6.2 7.7" fill="none" stroke="#14130F" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

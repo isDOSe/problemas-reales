@@ -1,0 +1,1199 @@
+/* ==========================================================================
+   TEMA 2 — NEO-BRUTALISTA JUVENIL (predeterminado)
+   Bloques saturados, Anton, bordes negros gruesos, sombras duras y descaro.
+   ========================================================================== */
+
+[data-tema="brutal"] {
+  --bg: #fff8e7;
+  --surface: #ffffff;
+  --surface-2: #ffe500;
+  --ink: #0b0b0b;
+  --ink-soft: #3a372f;
+  --line-soft: rgba(11, 11, 11, 0.25);
+  --accent: #ff4d00;
+  --accent-text: #b92b00;
+  --accent-2: #ffe500;
+  --accent-2-ink: #0b0b0b;
+  --good-text: #0a6b3d;
+  --error-text: #a8001e;
+  --error-border: #0b0b0b;
+  --error-bg: #ffd9d9;
+  --focus: #2f5bff;
+  --placeholder: #5b574c;
+  --selection: #ffe500;
+  --selection-ink: #0b0b0b;
+
+  --font-display: "Anton", Impact, "Arial Narrow", sans-serif;
+  --font-body: "Archivo", system-ui, sans-serif;
+
+  --container: 1280px;
+  --section-space: clamp(58px, 7vw, 96px);
+  --radius-card: 0px;
+  --radius-btn: 0px;
+  --radius-input: 0px;
+
+  --hero-weight: 400;
+  --h2-weight: 400;
+  --h2-size: clamp(2.9rem, 5.9vw, 5.6rem);
+  --h2-tracking: 0.005em;
+  --brand-weight: 400;
+  --footer-brand-weight: 400;
+  --cart-title-weight: 400;
+  --summary-title-weight: 400;
+  --price-weight: 400;
+  --punch-weight: 400;
+  --felicidades-size: clamp(4.6rem, 14vw, 12rem);
+  --felicidades-tracking: -0.01em;
+  --detail-title-size: clamp(2.8rem, 5.4vw, 5.2rem);
+  --card-title-size: 1.85rem;
+  --card-title-weight: 400;
+  --card-title-tracking: 0.01em;
+  --step-title-size: 1.5rem;
+  --step-title-weight: 400;
+  --step-title-tracking: 0.01em;
+  --quote-font: var(--font-display);
+  --quote-size: 1.7rem;
+  --quote-weight: 400;
+  --quote-tracking: 0.005em;
+  --cert-title-size: clamp(2.2rem, 3.6vw, 3.2rem);
+
+  --ticker-bg: #0b0b0b;
+  --ticker-ink: #ffe500;
+
+  --header-bg: #fff8e7;
+  --header-border: 3px solid #0b0b0b;
+  --nav-hover: #ffe500;
+  --nav-radius: 0px;
+
+  --cart-bg: #ff4d00;
+  --cart-ink: #0b0b0b;
+  --cart-border: 3px solid #0b0b0b;
+  --cart-shadow: 4px 4px 0 #0b0b0b;
+  --cart-count-bg: #ffe500;
+  --cart-count-ink: #0b0b0b;
+  --cart-count-border: 2px solid #0b0b0b;
+
+  --hero-bg: #fff8e7;
+  --hero-radius: 0px;
+  --hero-shadow: 8px 8px 0 #0b0b0b;
+  --hero-main-rotate: rotate(-2deg);
+  --hero-side-rotate: rotate(4deg);
+
+  --btn-border: 3px solid #0b0b0b;
+  --btn-primary-bg: #ff4d00;
+  --btn-primary-ink: #0b0b0b;
+  --btn-primary-border: 3px solid #0b0b0b;
+  --btn-primary-shadow: 4px 4px 0 #0b0b0b;
+  --btn-primary-hover: #ffe500;
+  --btn-secondary-bg: #c6ff3d;
+  --btn-secondary-ink: #0b0b0b;
+  --btn-secondary-border: 3px solid #0b0b0b;
+  --btn-secondary-hover: #ffe500;
+  --btn-secondary-shadow: 4px 4px 0 #0b0b0b;
+
+  --card-bg: #ffffff;
+  --card-border: 3px solid #0b0b0b;
+  --card-shadow: 6px 6px 0 #0b0b0b;
+  --card-hover-shadow: 9px 9px 0 #0b0b0b;
+  --card-hover-transform: translate(-3px, -3px);
+  --card-divider: 3px solid #0b0b0b;
+  --media-bg: #ffe500;
+  --grid-gap: 26px;
+  --card-hook-ink: #1d1b16;
+
+  --badge-border: 2px solid #0b0b0b;
+  --badge-radius: 0px;
+  --badge-shadow: 2px 2px 0 #0b0b0b;
+  --badge-discount-bg: #ff4d00;
+  --badge-discount-ink: #0b0b0b;
+  --badge-flag-bg: #c6ff3d;
+  --badge-flag-ink: #0b0b0b;
+  --badge-sold-bg: #0b0b0b;
+  --badge-sold-ink: #fff8e7;
+
+  --btn-add-bg: #ffe500;
+  --btn-add-ink: #0b0b0b;
+  --btn-add-border: 3px solid #0b0b0b;
+  --btn-add-radius: 0px;
+  --btn-add-shadow: 3px 3px 0 #0b0b0b;
+  --btn-add-hover-bg: #2f5bff;
+  --btn-add-hover-ink: #ffffff;
+
+  --input-border: 3px solid #0b0b0b;
+  --input-bg: #ffffff;
+  --input-shadow: 3px 3px 0 #0b0b0b;
+  --input-hover-border: #0b0b0b;
+  --chip-border: 3px solid #0b0b0b;
+  --chip-bg: #ffffff;
+  --chip-shadow: 3px 3px 0 #0b0b0b;
+  --chip-hover: #ffe500;
+  --chip-active-bg: #0b0b0b;
+  --chip-active-ink: #ffe500;
+  --chip-active-border: #0b0b0b;
+
+  --catalog-bg: #fff8e7;
+  --steps-bg: #2f5bff;
+  --quotes-bg: #ffe500;
+  --faq-bg: #fff8e7;
+  --section-border: 3px solid #0b0b0b;
+  --section-lead-ink: #2f2c25;
+  --faq-border: 3px solid #0b0b0b;
+
+  --steps-gap: 24px;
+  --step-bg: #ffffff;
+  --step-border: 3px solid #0b0b0b;
+  --step-radius: 0px;
+  --step-shadow: 6px 6px 0 #0b0b0b;
+  --step-padding: 24px;
+  --step-num-bg: #ff4d00;
+  --step-num-ink: #0b0b0b;
+  --step-num-border: 3px solid #0b0b0b;
+  --step-num-shadow: 3px 3px 0 #0b0b0b;
+  --step-num-radius: 0px;
+  --step-ink: #1d1b16;
+
+  --quotes-gap: 26px;
+  --quote-bg: #ffffff;
+  --quote-border: 3px solid #0b0b0b;
+  --quote-radius: 0px;
+  --quote-shadow: 6px 6px 0 #0b0b0b;
+  --quote-padding: 24px;
+  --quote-caption-ink: #0b0b0b;
+  --quote-muted-ink: #2f2c25;
+
+  --cta-bg: #0b0b0b;
+  --cta-ink: #fff8e7;
+  --cta-muted: rgba(255, 248, 231, 0.82);
+  --cta-btn-bg: #ffe500;
+  --cta-btn-ink: #0b0b0b;
+  --cta-btn-border: 3px solid #fff8e7;
+  --cta-btn-shadow: 5px 5px 0 #ff4d00;
+  --cta-btn-hover: #ff4d00;
+  --cta-btn-hover-ink: #0b0b0b;
+
+  --footer-bg: #0b0b0b;
+  --footer-bg-solid: #0b0b0b;
+  --footer-ink: #fff8e7;
+  --footer-muted: rgba(255, 248, 231, 0.72);
+  --footer-line: rgba(255, 248, 231, 0.32);
+  --footer-accent: #ffe500;
+
+  --detail-border: 3px solid #0b0b0b;
+  --detail-radius: 0px;
+  --detail-shadow: 8px 8px 0 #0b0b0b;
+  --detail-box-bg: #ffffff;
+  --detail-box-radius: 0px;
+  --buy-bg: #ffe500;
+  --buy-border: 3px solid #0b0b0b;
+  --buy-radius: 0px;
+  --buy-shadow: 6px 6px 0 #0b0b0b;
+  --qty-radius: 0px;
+  --qty-small-radius: 0px;
+  --price-tag-border: 2px solid #0b0b0b;
+  --thumb-border: 3px solid #0b0b0b;
+  --thumb-radius: 0px;
+
+  --cart-drawer-bg: #fff8e7;
+  --cart-footer-bg: #fff8e7;
+  --cart-border-left: 3px solid #0b0b0b;
+  --cart-drawer-shadow: -8px 0 0 #0b0b0b;
+  --backdrop: rgba(11, 11, 11, 0.62);
+  --icon-btn-border: 3px solid #0b0b0b;
+  --icon-btn-radius: 0px;
+
+  --toast-bg: #ffe500;
+  --toast-ink: #0b0b0b;
+  --toast-border: 3px solid #0b0b0b;
+  --toast-radius: 0px;
+  --toast-shadow: 5px 5px 0 #0b0b0b;
+  --toast-action-bg: #ff4d00;
+  --toast-action-ink: #0b0b0b;
+  --toast-action-border: 2px solid #0b0b0b;
+
+  --notice-bg: #ffe500;
+  --notice-ink: #0b0b0b;
+  --notice-border: 3px solid #0b0b0b;
+  --notice-radius: 0px;
+  --notice-shadow: 4px 4px 0 #0b0b0b;
+  --form-bg: #ffffff;
+  --form-border: 3px solid #0b0b0b;
+  --form-radius: 0px;
+  --form-shadow: 7px 7px 0 #0b0b0b;
+  --summary-bg: #c6ff3d;
+  --summary-bg-solid: #c6ff3d;
+  --summary-border: 3px solid #0b0b0b;
+  --summary-radius: 0px;
+  --summary-shadow: 7px 7px 0 #0b0b0b;
+  --card-box-bg: #fff8e7;
+  --card-box-radius: 0px;
+  --card-box-shadow: 4px 4px 0 #0b0b0b;
+  --pay-checked-bg: #ffe500;
+
+  --cert-bg: #ffffff;
+  --cert-ink: #0b0b0b;
+  --cert-border: 3px solid #0b0b0b;
+  --cert-radius: 0px;
+  --cert-shadow: 9px 9px 0 #0b0b0b;
+  --cert-muted: #3a372f;
+  --cert-divider: 3px solid #0b0b0b;
+  --owned-bg: #ffffff;
+  --owned-mark-border: 3px solid #0b0b0b;
+}
+
+/* --------------------------------------------------------------------------
+   Cabecera y navegación
+   -------------------------------------------------------------------------- */
+
+[data-tema="brutal"] .ticker {
+  font-family: var(--font-body);
+  letter-spacing: 0.05em;
+}
+
+[data-tema="brutal"] .brand-word {
+  font-family: var(--font-display);
+  font-size: 1.72rem;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+
+[data-tema="brutal"] .brand-word em {
+  display: inline-block;
+  padding: 0 5px;
+  border: 2px solid var(--ink);
+  background: var(--accent);
+  color: var(--ink);
+  font-style: normal;
+  transform: rotate(-2deg);
+}
+
+[data-tema="brutal"] .main-nav a {
+  border: 2px solid transparent;
+  border-radius: 0;
+  font-size: 0.8rem;
+  font-weight: 900;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+[data-tema="brutal"] .main-nav a:hover {
+  border-color: var(--ink);
+}
+
+[data-tema="brutal"] .cart-button {
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+[data-tema="brutal"] .cart-button:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 var(--ink);
+}
+
+[data-tema="brutal"] .cart-button:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+[data-tema="brutal"] .menu-toggle {
+  border-width: 3px;
+  border-radius: 0;
+  box-shadow: 3px 3px 0 var(--ink);
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+[data-tema="brutal"] .mobile-nav {
+  border-top: 3px solid var(--ink);
+}
+
+[data-tema="brutal"] .mobile-nav a {
+  border: 2px solid var(--ink);
+  border-radius: 0;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+/* --------------------------------------------------------------------------
+   Hero
+   -------------------------------------------------------------------------- */
+
+[data-tema="brutal"] .hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(3.4rem, 8.1vw, 8.3rem);
+  font-weight: 400;
+  line-height: 0.9;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+
+[data-tema="brutal"] .hero-line {
+  display: table;
+}
+
+[data-tema="brutal"] .hero-line--accent {
+  margin-top: 0.1em;
+  padding: 0.02em 0.14em 0.07em;
+  border: 3px solid var(--ink);
+  background: var(--accent);
+  color: var(--ink);
+  box-shadow: 6px 6px 0 var(--ink);
+  transform: rotate(-1.2deg);
+}
+
+[data-tema="brutal"] .hero-lead {
+  color: #29261f;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+[data-tema="brutal"] .hero-stats {
+  display: flex;
+}
+
+[data-tema="brutal"] .hero-facts {
+  border-top: 3px solid var(--ink);
+}
+
+[data-tema="brutal"] .hero-facts div + div {
+  border-color: var(--ink);
+}
+
+[data-tema="brutal"] .hero-facts dt {
+  color: var(--ink);
+  font-weight: 900;
+}
+
+[data-tema="brutal"] .hero-facts dd {
+  font-family: var(--font-body);
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+[data-tema="brutal"] .hero-stage::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  inset: 9% 5% 11% 8%;
+  border: 3px solid var(--ink);
+  background: #c6ff3d;
+  box-shadow: 8px 8px 0 var(--ink);
+  transform: rotate(2.2deg);
+}
+
+[data-tema="brutal"] .hero-stage::after {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  top: 2%;
+  left: 3%;
+  width: 76px;
+  height: 24px;
+  border: 3px solid var(--ink);
+  background: var(--pink, #ff9bd2);
+  box-shadow: 4px 4px 0 var(--ink);
+  transform: rotate(-7deg);
+}
+
+[data-tema="brutal"] .hero-card--main,
+[data-tema="brutal"] .hero-card--side {
+  border-radius: 0;
+  border: 3px solid var(--ink);
+}
+
+[data-tema="brutal"] .hero-card--main {
+  box-shadow: 8px 8px 0 var(--ink);
+}
+
+[data-tema="brutal"] .hero-card--side {
+  background: #ff9bd2;
+  box-shadow: 6px 6px 0 var(--ink);
+}
+
+[data-tema="brutal"] .hero-card--side .hero-card-caption {
+  border-top: 3px solid var(--ink);
+  background: #ff9bd2;
+  color: var(--ink);
+}
+
+[data-tema="brutal"] .hero-card-caption {
+  border-top: 3px solid var(--ink);
+  font-family: var(--font-body);
+}
+
+[data-tema="brutal"] .hero-card-name {
+  font-family: var(--font-display);
+  font-size: 1.28rem;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+
+[data-tema="brutal"] .hero-sticker {
+  position: absolute;
+  top: -8px;
+  right: 0;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 138px;
+  height: 138px;
+  padding: 12px;
+  border: 3px solid var(--ink);
+  border-radius: 50%;
+  background: var(--accent-2);
+  color: var(--ink);
+  text-align: center;
+  line-height: 1;
+  box-shadow: 5px 5px 0 var(--ink);
+  transform: rotate(-9deg);
+}
+
+[data-tema="brutal"] .hero-sticker span {
+  margin-bottom: 2px;
+  font-size: 0.7rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+[data-tema="brutal"] .hero-sticker strong {
+  font-family: var(--font-display);
+  font-size: 2.45rem;
+  font-weight: 400;
+  line-height: 1;
+}
+
+[data-tema="brutal"] .hero-sticker small {
+  margin-top: 4px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+[data-tema="brutal"] .hero-stamp {
+  position: absolute;
+  bottom: -9%;
+  left: -3%;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  padding: 8px 12px;
+  border: 3px solid var(--ink);
+  border-radius: 0;
+  background: #ff9bd2;
+  color: var(--ink);
+  line-height: 1.12;
+  box-shadow: 4px 4px 0 var(--ink);
+  transform: rotate(-4deg);
+}
+
+[data-tema="brutal"] .hero-stamp span {
+  font-size: 0.68rem;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+[data-tema="brutal"] .hero-stamp strong {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+/* --------------------------------------------------------------------------
+   Botones, chips e inputs
+   -------------------------------------------------------------------------- */
+
+[data-tema="brutal"] .btn {
+  font-weight: 900;
+  letter-spacing: 0.025em;
+  text-transform: uppercase;
+  transition: transform 0.14s ease, box-shadow 0.14s ease, background-color 0.14s ease, color 0.14s ease;
+}
+
+[data-tema="brutal"] .btn-primary:hover,
+[data-tema="brutal"] .btn-secondary:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 var(--ink);
+  color: var(--ink);
+}
+
+[data-tema="brutal"] .btn-primary:hover {
+  background: var(--accent-2);
+}
+
+[data-tema="brutal"] .btn-secondary:hover {
+  background: #ff9bd2;
+}
+
+[data-tema="brutal"] .btn-primary:active,
+[data-tema="brutal"] .btn-secondary:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+[data-tema="brutal"] .btn-text {
+  font-weight: 900;
+  text-transform: uppercase;
+  font-size: 0.82rem;
+  border: 2px solid transparent;
+  box-shadow: none;
+}
+
+[data-tema="brutal"] .btn-text:hover {
+  border-color: var(--ink);
+  background: var(--accent-2);
+  color: var(--ink);
+  transform: none;
+}
+
+[data-tema="brutal"] .search-form input,
+[data-tema="brutal"] select {
+  font-weight: 600;
+}
+
+[data-tema="brutal"] .search-form input:focus-visible,
+[data-tema="brutal"] .sort-box select:focus-visible {
+  outline-offset: 4px;
+}
+
+[data-tema="brutal"] .chips {
+  gap: 10px;
+}
+
+[data-tema="brutal"] .chip {
+  border-radius: 0;
+  font-size: 0.77rem;
+  font-weight: 900;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  transition: transform 0.14s ease, box-shadow 0.14s ease, background-color 0.14s ease, color 0.14s ease;
+}
+
+[data-tema="brutal"] .chip:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 5px 5px 0 var(--ink);
+}
+
+[data-tema="brutal"] .chip[aria-pressed="true"] {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 var(--ink);
+}
+
+/* --------------------------------------------------------------------------
+   Secciones y títulos
+   -------------------------------------------------------------------------- */
+
+[data-tema="brutal"] .section-head h2,
+[data-tema="brutal"] .faq-intro h2,
+[data-tema="brutal"] .page-head h1,
+[data-tema="brutal"] .cierre h2 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  line-height: 0.94;
+  letter-spacing: 0.008em;
+  text-transform: uppercase;
+}
+
+[data-tema="brutal"] .section-lead {
+  font-weight: 500;
+}
+
+/* Tarjetas de producto */
+[data-tema="brutal"] .product-card {
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+[data-tema="brutal"] .product-card:nth-child(4n + 1) .product-body {
+  background: #fffdf5;
+}
+
+[data-tema="brutal"] .product-card:nth-child(4n + 2) .product-body {
+  background: #ffe500;
+}
+
+[data-tema="brutal"] .product-card:nth-child(4n + 3) .product-body {
+  background: #c6ff3d;
+}
+
+[data-tema="brutal"] .product-card:nth-child(4n + 4) .product-body {
+  background: #ff9bd2;
+}
+
+[data-tema="brutal"] .product-card:hover {
+  transform: translate(-3px, -3px);
+}
+
+[data-tema="brutal"] .product-title {
+  font-family: var(--font-display);
+  font-size: 1.85rem;
+  font-weight: 400;
+  line-height: 1.02;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+
+[data-tema="brutal"] .product-title a {
+  background-image: none;
+}
+
+[data-tema="brutal"] .product-title a:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 2.5px;
+  text-underline-offset: 4px;
+}
+
+[data-tema="brutal"] .product-meta {
+  color: var(--ink);
+  font-weight: 900;
+}
+
+[data-tema="brutal"] .product-hook {
+  font-weight: 500;
+}
+
+[data-tema="brutal"] .product-foot {
+  border-top-color: var(--ink);
+}
+
+[data-tema="brutal"] .price-now {
+  font-size: 1.3rem;
+  font-weight: 900;
+}
+
+[data-tema="brutal"] .btn-add {
+  font-size: 0.74rem;
+  font-weight: 900;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  transition: transform 0.14s ease, box-shadow 0.14s ease, background-color 0.14s ease, color 0.14s ease;
+}
+
+[data-tema="brutal"] .btn-add:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 5px 5px 0 var(--ink);
+}
+
+[data-tema="brutal"] .btn-add:active {
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0 var(--ink);
+}
+
+[data-tema="brutal"] .badge {
+  font-weight: 900;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+[data-tema="brutal"] .empty-state {
+  border: 3px dashed var(--ink);
+  border-radius: 0;
+}
+
+[data-tema="brutal"] .empty-state h3 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+/* Cómo funciona */
+[data-tema="brutal"] .como-funciona {
+  color: #fff8e7;
+}
+
+[data-tema="brutal"] .como-funciona .section-head h2 {
+  color: #fff8e7;
+}
+
+[data-tema="brutal"] .como-funciona .section-lead {
+  color: rgba(255, 248, 231, 0.86);
+}
+
+[data-tema="brutal"] .step:nth-child(2) {
+  background: #ff9bd2;
+}
+
+[data-tema="brutal"] .step:nth-child(3) {
+  background: #c6ff3d;
+}
+
+[data-tema="brutal"] .step:nth-child(4) {
+  background: #ffe500;
+}
+
+[data-tema="brutal"] .step-num {
+  font-size: 1.2rem;
+}
+
+[data-tema="brutal"] .step h3 {
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 1.04;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+
+[data-tema="brutal"] .step p {
+  font-weight: 500;
+}
+
+/* Testimonios */
+[data-tema="brutal"] .quote:nth-child(1) {
+  background: #ffffff;
+}
+
+[data-tema="brutal"] .quote:nth-child(2) {
+  background: #c6ff3d;
+}
+
+[data-tema="brutal"] .quote:nth-child(3) {
+  background: #ff9bd2;
+}
+
+[data-tema="brutal"] .quote blockquote p {
+  font-family: var(--font-display);
+  font-size: 1.7rem;
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: 0.008em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+[data-tema="brutal"] .quote figcaption strong {
+  font-weight: 900;
+}
+
+/* Preguntas frecuentes */
+[data-tema="brutal"] .faq-list summary {
+  font-weight: 900;
+  text-transform: uppercase;
+  font-size: 0.98rem;
+  letter-spacing: 0.01em;
+}
+
+[data-tema="brutal"] .faq-list summary::after {
+  font-weight: 900;
+}
+
+/* Cierre */
+[data-tema="brutal"] .cierre-inner {
+  max-width: 1080px;
+}
+
+[data-tema="brutal"] .cierre h2 {
+  font-size: clamp(3rem, 7.4vw, 7rem);
+  line-height: 0.9;
+}
+
+[data-tema="brutal"] .cierre .btn-primary:hover {
+  background: #ff4d00;
+}
+
+/* --------------------------------------------------------------------------
+   Pie de página
+   -------------------------------------------------------------------------- */
+
+[data-tema="brutal"] .footer-brand span {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+
+[data-tema="brutal"] .footer-brand em {
+  display: inline-block;
+  padding: 0 5px;
+  background: var(--accent);
+  color: var(--ink);
+  font-style: normal;
+}
+
+[data-tema="brutal"] .footer-nav h2,
+[data-tema="brutal"] .footer-disclaimer h2 {
+  color: var(--accent-2);
+  font-weight: 900;
+}
+
+/* --------------------------------------------------------------------------
+   Ficha de producto
+   -------------------------------------------------------------------------- */
+
+[data-tema="brutal"] .breadcrumb ol {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+[data-tema="brutal"] .page-head-soft {
+  font-style: normal;
+  font-weight: 400;
+}
+
+[data-tema="brutal"] .detail-title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  line-height: 0.92;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+
+[data-tema="brutal"] .detail-hook {
+  max-width: 34ch;
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 1.9vw, 1.7rem);
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+[data-tema="brutal"] .detail-desc {
+  color: #29261f;
+  font-weight: 500;
+}
+
+[data-tema="brutal"] .detail-box h2 {
+  color: var(--ink);
+  font-weight: 900;
+}
+
+[data-tema="brutal"] .check-list li::before {
+  border-radius: 0;
+  border: 2px solid var(--ink);
+  background-color: var(--accent-2);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230b0b0b' stroke-width='3.4' stroke-linecap='square' stroke-linejoin='miter'%3E%3Cpath d='m5 12.5 4.5 4.5L19 7'/%3E%3C/svg%3E");
+}
+
+[data-tema="brutal"] .detail-price .price-now {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 4.2vw, 3.9rem);
+  font-weight: 400;
+  line-height: 0.95;
+  letter-spacing: 0.01em;
+}
+
+[data-tema="brutal"] .detail-price .price-before {
+  color: var(--ink);
+}
+
+[data-tema="brutal"] .price-tag {
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+[data-tema="brutal"] .detail-stock {
+  color: var(--ink);
+  font-weight: 900;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  letter-spacing: 0.02em;
+}
+
+[data-tema="brutal"] .qty {
+  box-shadow: 3px 3px 0 var(--ink);
+}
+
+[data-tema="brutal"] .detail-media-note {
+  color: #3a372f;
+  font-weight: 500;
+}
+
+[data-tema="brutal"] .detail-perks {
+  font-weight: 700;
+}
+
+[data-tema="brutal"] .not-found h1 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+[data-tema="brutal"] .not-found-code {
+  font-family: var(--font-display);
+  font-weight: 400;
+}
+
+/* --------------------------------------------------------------------------
+   Carrito, checkout
+   -------------------------------------------------------------------------- */
+
+[data-tema="brutal"] .cart-head h2,
+[data-tema="brutal"] .summary-card h2,
+[data-tema="brutal"] .form-head h2,
+[data-tema="brutal"] .checkout-vacio h2 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+
+[data-tema="brutal"] .cart-item-title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 1.24rem;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+
+[data-tema="brutal"] .cart-empty h3 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+[data-tema="brutal"] .form-progress li {
+  border-radius: 0;
+  border: 2px solid var(--ink);
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+[data-tema="brutal"] .form-progress li.is-current {
+  background: var(--accent-2);
+  color: var(--ink);
+}
+
+[data-tema="brutal"] .form-set legend {
+  color: var(--ink);
+  font-weight: 900;
+}
+
+[data-tema="brutal"] .pay-option {
+  border: 3px solid var(--ink);
+}
+
+[data-tema="brutal"] .pay-option:has(input:checked) {
+  box-shadow: 3px 3px 0 var(--ink);
+}
+
+[data-tema="brutal"] .pay-option input {
+  accent-color: var(--ink);
+}
+
+[data-tema="brutal"] .card-box {
+  border: 3px solid var(--ink);
+}
+
+[data-tema="brutal"] .coupon-feedback.is-ok {
+  color: #064e2b;
+}
+
+[data-tema="brutal"] .summary-card .btn-secondary {
+  background: #ffffff;
+}
+
+[data-tema="brutal"] .summary-card .btn-secondary:hover {
+  background: #ffe500;
+}
+
+/* --------------------------------------------------------------------------
+   Felicidades
+   -------------------------------------------------------------------------- */
+
+[data-tema="brutal"] .felicidades-title {
+  font-family: var(--font-display);
+  font-size: clamp(4.6rem, 14vw, 12rem);
+  font-weight: 400;
+  line-height: 0.83;
+  letter-spacing: -0.005em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+[data-tema="brutal"] .felicidades-title span {
+  color: var(--accent);
+  text-shadow: 5px 5px 0 var(--ink);
+}
+
+[data-tema="brutal"] .felicidades-sub {
+  font-weight: 600;
+  color: #29261f;
+}
+
+[data-tema="brutal"] .felicidades-punch {
+  max-width: 24ch;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4.2vw, 3.8rem);
+  font-weight: 400;
+  line-height: 1.3;
+  letter-spacing: 0.008em;
+  text-transform: uppercase;
+}
+
+[data-tema="brutal"] .felicidades-punch em {
+  display: inline;
+  padding: 0.05em 0.1em 0.08em;
+  background: var(--accent-2);
+  border: 2px solid var(--ink);
+  box-shadow: 3px 3px 0 var(--ink);
+  color: var(--ink);
+  font-style: normal;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+[data-tema="brutal"] .felicidades-punch-sub {
+  color: #29261f;
+  font-weight: 500;
+}
+
+[data-tema="brutal"] .owned > h2 {
+  color: var(--ink);
+  font-weight: 900;
+}
+
+[data-tema="brutal"] .owned-item:nth-child(2n) {
+  background: var(--accent-2);
+}
+
+[data-tema="brutal"] .owned-item:nth-child(3n) {
+  background: #ff9bd2;
+}
+
+[data-tema="brutal"] .owned-text strong {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 1.35rem;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+
+[data-tema="brutal"] .owned-text small {
+  color: #1d1b16;
+  font-weight: 500;
+}
+
+[data-tema="brutal"] .owned-qty {
+  color: var(--ink);
+  font-weight: 900;
+}
+
+[data-tema="brutal"] .certificado-brand {
+  font-family: var(--font-display);
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+}
+
+[data-tema="brutal"] .certificado h2 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  line-height: 0.94;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+
+[data-tema="brutal"] .certificado-sello {
+  border-radius: 0;
+  border: 3px solid var(--accent-text);
+  transform: rotate(4deg);
+}
+
+[data-tema="brutal"] .certificado-lista li {
+  font-family: var(--font-display);
+  font-size: 1.32rem;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+
+[data-tema="brutal"] .certificado-lista li span {
+  font-family: var(--font-body);
+  font-weight: 900;
+}
+
+[data-tema="brutal"] .certificado-datos dt {
+  color: var(--ink);
+  font-weight: 900;
+}
+
+[data-tema="brutal"] .certificado-legend,
+[data-tema="brutal"] .certificado-intro {
+  color: #3a372f;
+  font-weight: 500;
+}
+
+[data-tema="brutal"] .firma-linea {
+  font-family: var(--font-display);
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+
+[data-tema="brutal"] .felicidades-vacio-title {
+  font-family: var(--font-display);
+  font-style: normal;
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+[data-tema="brutal"] .felicidades-vacio h1 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+/* --------------------------------------------------------------------------
+   Responsive del tema
+   -------------------------------------------------------------------------- */
+
+@media (max-width: 600px) {
+  [data-tema="brutal"] .brand-word {
+    font-size: 1.35rem;
+  }
+
+  [data-tema="brutal"] .hero-title {
+    font-size: clamp(2.9rem, 13vw, 4.4rem);
+  }
+
+  [data-tema="brutal"] .hero-line--accent {
+    box-shadow: 4px 4px 0 var(--ink);
+  }
+
+  [data-tema="brutal"] .hero-sticker {
+    top: -10px;
+    right: -4px;
+    width: 108px;
+    height: 108px;
+    padding: 8px;
+    box-shadow: 4px 4px 0 var(--ink);
+  }
+
+  [data-tema="brutal"] .hero-sticker strong {
+    font-size: 1.95rem;
+  }
+
+  [data-tema="brutal"] .hero-stamp {
+    left: -2%;
+    bottom: -9%;
+  }
+
+  [data-tema="brutal"] .hero-stage::before {
+    inset: 10% 3% 12% 4%;
+  }
+
+  [data-tema="brutal"] .btn-primary:hover,
+  [data-tema="brutal"] .btn-secondary:hover,
+  [data-tema="brutal"] .chip:hover,
+  [data-tema="brutal"] .btn-add:hover {
+    transform: none;
+  }
+}
+
+@media (max-width: 380px) {
+  [data-tema="brutal"] .hero-title {
+    font-size: 2.85rem;
+  }
+}

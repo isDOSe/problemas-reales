@@ -1,0 +1,7 @@
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Allow: /
+Disallow: /checkout/
+Disallow: /felicidades/
+
+Sitemap: https://problemasrealesstore.isdose.com/sitemap.xml
